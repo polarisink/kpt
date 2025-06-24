@@ -1,0 +1,13 @@
+server:
+  port: 8085
+
+spring:
+  application:
+    name: laokou-common-core
+  profiles:
+    active: test
+  disruptor:
+    buffer-size: 1024
+  wiremock-server:
+    https-port: 8885
+    port: 8884
